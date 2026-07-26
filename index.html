@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navjot's Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Navjot's Personal Portfolio</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="images/me.jpeg" alt="Profile picture of Navjot" width="200">
+
+            <p>
+                Hello! My name is Navjot, and I am a Bachelor of Information Technology (BIT)
+                student at Model Institute of Technology in Kathmandu. I am interested in
+                Artificial Intelligence, Cybersecurity, Cloud Computing, and Software
+                Development. I enjoy learning new technologies and building practical
+                projects to improve my technical skills.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <dl>
+                <dt>HTML5</dt>
+                <dd>Developing semantic and accessible web pages using HTML5.</dd>
+
+                <dt>Python</dt>
+                <dd>Writing programs and solving computational problems.</dd>
+
+                <dt>AWS Cloud</dt>
+                <dd>Understanding cloud computing services and deployment.</dd>
+
+                <dt>Cybersecurity</dt>
+                <dd>Learning networking and information security concepts.</dd>
+            </dl>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <article>
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A simple personal portfolio website created using semantic HTML5 without CSS.
+                </p>
+
+                <p>
+                    <a href="https://github.com/navjot07-stack/personal-portfolio-html"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View GitHub Repository
+                    </a>
+                </p>
+            </article>
+
+            <article>
+                <h3>AWS Static Website Hosting</h3>
+
+                <p>
+                    A static website hosted on Amazon S3 as part of cloud computing practice.
+                </p>
+
+                <p>
+                    <a href="https://github.com/navjot07-stack/personal-portfolio-html"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View GitHub Repository
+                    </a>
+                </p>
+            </article>
+        </section>
+
+        <!-- Image Gallery Section -->
+        <section id="gallery">
+            <h2>Image Gallery</h2>
+
+            <div class="slider">
+
+                <button class="prev">&#10094;</button>
+
+                <div class="slider-container">
+
+                    <div class="slider-track">
+
+                        <img src="images/slider1.jpg" alt="Slider Image 1">
+                        <img src="images/slider2.jpg" alt="Slider Image 2">
+                        <img src="images/slider3.jpg" alt="Slider Image 3">
+                        <img src="images/slider4.jpg" alt="Slider Image 4">
+                        <img src="images/slider5.jpg" alt="Slider Image 5">
+
+                    </div>
+
+                    <div class="dots"></div>
+
+                </div>
+
+                <button class="next">&#10095;</button>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Submit</button>
+                </p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Navjot. All rights reserved.</p>
+    </footer>
+
+    <script src="slider.js"></script>
+
+</body>
+
+</html>
